@@ -1,0 +1,16 @@
+# Lecture Compressor dependencies
+#
+# NOTE: FFmpeg itself is NOT a Python package and is not installed by pip.
+# You must install it separately - see README.md.
+
+customtkinter>=5.2.2
+
+# Optional: enables dragging video files directly into the app window.
+# The app works fully without it (use the Add Files / Add Folder buttons
+# instead) - if installation gives you trouble on your platform, it's
+# safe to remove this line.
+tkinterdnd2>=0.3.0
+
+# Optional: only needed if you want to package the app into a standalone
+# .exe (Windows) or .app (macOS). Not required to just run the app.
+pyinstaller>=6.3.0

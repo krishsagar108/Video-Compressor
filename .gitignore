@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+vpssf/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Executables
+*.exe
+
+# FFmpeg binaries
+ffmpeg_bin/
+
+# IDE
+.vscode/
+
+# Environment/secrets
+.env
